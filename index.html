@@ -4,12 +4,67 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>School Sports Days</title>
+    <style>
+        label,p{
+            font-size: 18px;
+        }
+        
+        body{
+            background-color: antiquewhite;
+        }
+        form, div {
+            border: 1px solid grey;
+            background-color: rgb(194, 194, 194);
+        }
+    
+    </style>
 </head>
 <body>
     <h1>სარეგისტრაციო ფორმა</h1>
-<form>
-
-</form>
-    
+    <form action="#">
+        <div>
+            <label for="stName">მოსწავლის სახელი და გვარი:</label><br>
+            <input type="text" id="stName" required name="name" placeholder="სახელი, გვარი"/>
+        </div>
+        <div>
+            <label for="stEmail">მოსწავლის მეილი:</label><br>
+            <input type="email" id="stEmail" required name="email" placeholder="qwerty@example.com"/>
+        </div>
+        <div>
+            <label for="stId">მოსწავლის ID:</label><br>
+            <input type="number" id="stId" required name="id" min="100000" max="999999" placeholder="123456"/>
+        </div>
+        <div>
+            <label for="stDate">ღონისძიების თარიღი:</label><br>
+            <input type="date" id="stDate" name="date"/>
+        </div>
+        <div>
+            <p>მაისურის ზომა:</p>
+            <input type="radio" id="s" name="shirt"/>
+            <label for="s">S</label><br>
+            <input type="radio" id="m" name="shirt"/>
+            <label for="m">M</label><br>
+            <input type="radio" id="l" name="shirt"/>
+            <label for="l">L</label><br>
+            <input type="radio" id="xl" name="shirt"/>
+            <label for="xl">XL</label><br>
+        </div>
+        <div>
+            <label for="ctName">საკონტაქტო პირი:</label><br>
+            <input type="text" id="ctName" name="ctname" placeholder="სახელი, გვარი"/>
+        </div>
+        <div>
+            <label for="ctTel">ტელეფონი:</label><br>
+            <input type="tel" id="ctTel" name="tel" placeholder="+123-45-67-89"/>
+        </div>
+        <div>
+            <label for="check">ვეთანხმები პირობებს:</label>
+            <input type="checkbox" id="check" required name="check" />
+        </div>
+        <div>
+            <input type="submit"/>
+            <input type="reset"/>
+        </div>
+    </form>
 </body>
 </html>
